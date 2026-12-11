@@ -1,0 +1,10 @@
+1|Kirk_Villas|Registered
+3|Kirk_Villas|Registered
+3|John_Doe|Registered
+4|Cj_Pulvera|Registered
+4|Adken_Carbonera|Registered
+5|Adken_Carbonera|Registered
+6|Adken_Carbonera|Registered
+7|Kirk_Villas|Registered
+2|Ervin_Louis|Registered
+9|BrgyLuz_Official|Accepted

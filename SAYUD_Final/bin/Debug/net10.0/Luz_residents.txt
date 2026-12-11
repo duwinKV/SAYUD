@@ -1,0 +1,7 @@
+Kirk_Villas|Kirk Villas|19|Male|Single|Child|Purok 1|Cabantan Street Barangay Luz, Cebu City|No|No
+Juan_DelaCruz|Juan DelaCruz|46|Male|Separated|Head|Purok 2|Cabantan Street Barangay Luz, Cebu City|Yes|No
+Maria_Santos|Maria Santos|52|Female|Married|Spouse|Purok 3|Cabantan Street Barangay Luz, Cebu City|No|No
+John_Doe|John Doe|24|Male|Single|Head|Purok 1|Cabantan Street, Barrio Luz, Cebu City|No|No
+Kirk_V|Kirk  Villas|19|Male|Single|Child|Purok 1|Cabantan Street Cebu City|No|No
+KirkV|Kirk Villas|19|Male|Single|Child|Purok 1|Cabantan Street Barangay Luz, Cebu City|No|No
+Ervin_Louis|Ervin Louis|12|Male|Single|Child|Purok 1|Cabantan Street Cebu City|No|No

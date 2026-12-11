@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "dlLwPXHnxos=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Kirk\\source\\repos\\SAYUD_Final\\SAYUD_Final.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Kirk\\.nuget\\packages\\spectre.console\\0.57.2\\spectre.console.0.57.2.nupkg.sha512",
+    "C:\\Users\\Kirk\\.nuget\\packages\\spectre.console.ansi\\0.57.2\\spectre.console.ansi.0.57.2.nupkg.sha512",
+    "C:\\Users\\Kirk\\.nuget\\packages\\system.diagnostics.eventlog\\6.0.0\\system.diagnostics.eventlog.6.0.0.nupkg.sha512",
+    "C:\\Users\\Kirk\\.nuget\\packages\\taskscheduler\\2.12.2\\taskscheduler.2.12.2.nupkg.sha512"
+  ],
+  "logs": []
+}
